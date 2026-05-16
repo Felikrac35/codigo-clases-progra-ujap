@@ -1,0 +1,18 @@
+opcion = 0
+while opcion != 3:
+    print("\n *** Menu***")
+    print("1 saludar")
+    print("2 motrar")
+    print("3 salvar")
+    opcion= int(input("seleccione un valor de 1 a 3 "))
+    if opcion == 1:
+        (
+        print("hola bienbenido a mi programa")
+        )
+    elif opcion == 2:
+        print("el programa fue creado el 18 del 4 del 2026")
+    elif opcion == 3:
+        print("cerrando el programa")
+        break
+    else:
+        print("su opcion es incorrecta")
