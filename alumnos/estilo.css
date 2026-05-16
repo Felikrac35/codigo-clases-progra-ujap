@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(255, 248, 176);
+    padding: 50px;           
+    border: 40px solid black; 
+    margin: 50px 0;         
+    color: rgb(16, 15, 0);           
+    }
+html{
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.uno{
+        background-color: rgb(255, 255, 255);       
+        color: rgb(255, 255, 255);                           
+    }
+
+.card-body{
+    background-color: rgba(240, 192, 144, 0.841);
+    padding: 50px;           
+    border: 20px solid black; 
+    margin: 10px 0;         
+    color: rgb(0, 0, 0);  
+}

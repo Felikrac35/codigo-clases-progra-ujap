@@ -1,32 +1,46 @@
+<html>
 <head>
-    <title> ingrese sus datos </title>
-
-
+    <title>Login</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Tu estilo personalizado -->
+    <link rel="stylesheet" href="estilo.css"> 
 </head>
-<body>
- 
 
-    
-    <h1><strong> Indique sus datos porfavor </strong></h1> 
-    
-    
+    <!-- Contenedor principal que centra todo vertical y horizontalmente -->
+    <div class="d-flex flex-column justify-content-center align-items-center vh-100">
+        
+        <!-- Sección del título y el GIF -->
+        <div class="text-center mb-3">
+            <h1>Ingrese sus datos</h1>
+            <img src='https://i.pinimg.com/originals/ca/6c/74/ca6c744333366d89b3824449cb844c2e.gif' alt='gato salta' width="200" height="200" />
+        </div>
+        
+        <!-- Tarjeta (Card) Centrada -->
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+                <h5 class="card-title text-center mb-3">Login</h5>
+                
+                <form action="process_login.php" method="POST">
+                    <div class="mb-3">
+                        <input type="text" name="usuario" placeholder="Indique su usuario">
+                    </div>
+                    <div class="mb-3">
+                        <input type="password" name="clave" placeholder="Indique su clave">
+                    </div>
+                    <div class="d-grid">
+                            <div class ="card-body">
+                        <button type="submit" class="btn btn-primary">Enviar</button> 
+                            </div>
+                    </div>
+                </form>
 
-    <form action="process_login.php" method="POST">
-        <input type="text" name="nombre" placeholder="indique nombre"><br>
-        <input type="email" name="correo" placeholder="indique email"><br>
-        <input type="password" name="clave" placeholder="indique su clave"><br>
-        <input type="date" name="fecha"><br>
-        <input type="time" name="tiempo"><br>
-        <br>
-        <select name="lenguajes" id="leng">
-            <option value="PHP">PHP</option>
-            <option value="C+">C+</option>
-            <option value="PYTHON">PYTHON</option>
-            <option value="C#">C#</option>
-            <option value="JAVA">JAVA</option>
-        </select>
-        <br><br>
-        <input type="submit" value="Enviar Datos">
-    </form> 
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bootstrap Script al final del body -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>  
 </body>   
-</html> 
+</html>
