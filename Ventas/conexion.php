@@ -1,10 +1,10 @@
 <?php
 $host = 'localhost';
 $user = 'root';
-$password = ' ';
+$password = '';
 $db = 'taller_ventas';
 
-$conn = new mysqli($host, $user, $pasword, $db);
+$conn = new mysqli($host, $user, $password, $db);
 
 if ($conn->connect_error){
     die("Error critico de conexion:".$conn->connect_error);
